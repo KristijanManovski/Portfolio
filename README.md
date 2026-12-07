@@ -61,7 +61,7 @@ AI is my assistant, not my replacement. The human-in-the-loop rule: **AI drafts,
 
 Reusable prompts and workflows I use in my daily QA work:
 
-➡️ **[AI QA Prompt Library](./AI-QA-Workflows/PROMPT_LIBRARY.md)**
+➡️ **[AI QA Prompt Library](./PROMPT_LIBRARY.md)**
 
 Includes prompts for: test case generation, edge-case discovery, requirement review, bug report polishing, Playwright test drafting, Postman assertions, SQL validation, and exploratory test charters.
 
@@ -131,7 +131,7 @@ Includes prompts for: test case generation, edge-case discovery, requirement rev
 ## Examples of My Work
 
 ### 🤖 AI-Assisted QA
-- [AI QA Prompt Library](./AI-QA-Workflows/PROMPT_LIBRARY.md)
+- [AI QA Prompt Library](./PROMPT_LIBRARY.md)
 
 ### 🎭 Playwright
 - [End-to-End UI Automation (SauceDemo)](https://github.com/KristijanManovski/Portfolio/tree/main/Playwright-Portoflio-Projects-KristijanManovski)
@@ -154,4 +154,3 @@ Includes prompts for: test case generation, edge-case discovery, requirement rev
 ### 🧠 Mind Maps
 - [Team-Building Event](https://drive.google.com/file/d/1Qk4G0GGS4Wn7SJXsBYKV1sJ4qkF0nUnd/view)
 - [Twitter/X Functionalities](https://drive.google.com/file/d/1lnWwZrfJWN9heNZD26tOPZMrZvoEPGGW/view)
-
