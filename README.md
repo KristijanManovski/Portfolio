@@ -1,161 +1,157 @@
-# QA Engineer Portfolio
+# Kristijan Manovski — AI-Augmented QA Engineer
 
-> Manual & Automation QA Engineer | Playwright • Postman • SQL • Jira • AI-assisted testing
+**Manual + automation QA (Playwright, Postman, SQL) who uses AI every day, with human judgment on every result.**
+I use Claude and ChatGPT to design tests faster, find edge cases I would miss, speed up automation, and write clearer bug reports — then I verify everything before it ships.
+
+📍 Skopje, North Macedonia · 🌍 Open to remote roles worldwide
+📧 kristijan8822@gmail.com · 📞 +389 78 403 595
+[📄 CV (PDF)](https://drive.google.com/file/d/1HcHNB5Bbpir_N3ZmIL28npZ3ZX1xj6CE/view) · [🔗 LinkedIn](https://www.linkedin.com/in/kristijan-manovski-734191297)
+
+---
+
+## Contents
 
 - [About Me](#about-me)
-- [Highlights](#highlights)
-- [CV & LinkedIn](#cv--linkedin)
-- [Contact Information](#contact-information)
-- [Work Experience](#work-experience)
+- [How I Use AI in QA](#how-i-use-ai-in-qa)
+- [AI Workflows & Prompt Library](#ai-workflows--prompt-library)
 - [Skills](#skills)
 - [Tools](#tools)
-- [Certificates](#certificates)
-- [Education](#education)
+- [Work Experience](#work-experience)
+- [Education & Certificates](#education--certificates)
 - [Examples of My Work](#examples-of-my-work)
 
 ---
 
 ## About Me
 
-QA Engineer with 2+ years of hands-on experience in manual testing, API testing, and UI test automation (Playwright) on SaaS and mobile products. I design risk-based test cases, automate regression scenarios, validate APIs with Postman and backend data with SQL, and report defects with clear reproduction steps in Jira. I also use AI tools to speed up test design and improve coverage. Open to QA Engineer / QA Automation Engineer roles (remote or hybrid).
+QA Engineer with hands-on experience in manual, API, and automated testing for web and mobile products. I combine a solid testing foundation (risk-based thinking, exploratory testing, clear documentation) with AI tools that make me faster and more thorough, without giving up accountability for quality.
 
-## Highlights
-
-- **UI Automation:** Playwright end-to-end project for an e-commerce app, with a documented test plan
-- **API Testing:** 2 Postman collections (full e-commerce order flow and CRUD testing)
-- **Backend Validation:** SQL queries for data verification (joins, subqueries)
-- **Test Documentation:** test cases, bug reports, exploratory test charter, and mind maps
-- **AI in QA:** certified in using AI and ChatGPT for test design and QA tasks
-
-## CV & LinkedIn
-
-- [Download my CV (PDF)](https://drive.google.com/file/d/1F_VimHdS4_ciqUACHcEcGoC8HM-pa1q2/view)
-- [My LinkedIn](https://www.linkedin.com/in/kristijan-manovski-734191297)
-
-## Contact Information
-
-- Email: kristijan8822@gmail.com
-- Phone: +389 78 403 595
+**What I bring**
+- Strong test design: functional, regression, exploratory, API, and data validation
+- Practical AI workflows for test design, automation, and bug reporting
+- Clear communication with developers and product teams
 
 ---
 
-## Work Experience
+## How I Use AI in QA
 
-### QA Tester (Freelance / Crowdtesting) – uTest
-*July 2022 – Present*
+AI is my assistant, not my replacement. The human-in-the-loop rule: **AI drafts, I verify.**
 
-- Execute test cycles on real-world web and mobile products for international clients, following client test plans and deadlines
-- Report defects with clear reproduction steps, evidence (screenshots/video), and accurate severity
-- Perform API testing with Postman and automate repeatable scenarios with Playwright
-- Collaborate with global QA teams and test leads in distributed, async environments
+| QA activity | How AI helps | What I always do myself |
+|---|---|---|
+| **Requirements analysis** | Surfaces ambiguities, missing acceptance criteria, and risky areas | Confirm questions with the product owner |
+| **Test design** | Generates test ideas, boundary values, negative and edge cases | Prioritize by risk, remove duplicates and irrelevant cases |
+| **Test data** | Produces realistic and invalid datasets | Check data against real constraints and privacy rules |
+| **Automation (Playwright)** | Drafts locators, page objects, and test scaffolding; explains failing tests | Run, review, and refactor every line; keep tests stable |
+| **API testing (Postman)** | Suggests request scenarios, assertions, and auth/error cases | Validate against the real API contract |
+| **SQL validation** | Helps write and explain queries for backend checks | Test queries on safe data before trusting results |
+| **Bug reports** | Cleans up wording, structure, and reproduction steps | Reproduce the bug and attach real evidence |
+| **Exploratory testing** | Brainstorms charters and "what if" scenarios | Do the actual exploring and judge what matters |
+| **Learning & debugging** | Explains DevTools output, network errors, and unfamiliar tech | Verify against documentation |
 
-### QA Engineer – ANTWEB
-*May 2025 – December 2025*
+### My AI principles
+1. **Verify, never trust blindly.** AI can sound confident and be wrong.
+2. **Protect data.** No real customer data, credentials, or confidential code in public AI tools.
+3. **Small, specific prompts.** Context, role, format, and constraints give better output.
+4. **Keep the human judgment.** Risk, priority, and "is this actually a bug?" stay with me.
 
-- Tested a SaaS platform end to end through manual and automated testing
-- Built and maintained Playwright automated tests for critical user flows, reducing manual regression effort
-- Tested REST APIs in Postman and validated backend data with SQL queries
-- Logged, tracked, and retested defects in Jira; worked closely with developers and product owners in Agile sprints
+---
 
-### QA Engineer – Nymph
-*March 2024 – June 2024*
+## AI Workflows & Prompt Library
 
-- Tested a mobile application for functionality, usability, and compatibility
-- Identified, documented, and prioritized defects; verified fixes before release
-- Contributed to a better user experience by reporting usability issues
+Reusable prompts and workflows I use in my daily QA work:
+
+➡️ **[AI QA Prompt Library](./AI-QA-Workflows/PROMPT_LIBRARY.md)**
+
+Includes prompts for: test case generation, edge-case discovery, requirement review, bug report polishing, Playwright test drafting, Postman assertions, SQL validation, and exploratory test charters.
 
 ---
 
 ## Skills
 
-- **Testing:** Manual Testing, Exploratory, Smoke, Sanity, Regression, Test Design, Risk-Based Testing
-- **API Testing:** Postman (collections, scripts, environments), REST APIs
-- **UI Automation:** Playwright
-- **Databases:** SQL (joins, subqueries, data validation)
-- **AI in QA:** AI-assisted test case generation, edge-case discovery, prompt writing for testing tasks
-- **Process:** Scrum, Kanban, Test Planning, Bug Reporting & Tracking
-- **Soft Skills:** Communication, Teamwork, Problem-Solving, Attention to Detail
+**Testing:** Manual Testing · Exploratory · Smoke · Sanity · Regression · Test Design · Risk-Based Testing
+**API & Automation:** Postman · Playwright (JavaScript) · Selenium
+**AI for QA:** Claude · ChatGPT · Generative AI for test design · Prompt Engineering · AI-assisted automation and debugging
+**Data & Debugging:** SQL · Browser DevTools
+**Process:** Scrum · Kanban · Bug Reporting & Tracking (Jira)
+**Soft skills:** Communication · Teamwork · Problem-Solving · Attention to Detail · Adaptability · Critical Thinking · User-Oriented Mindset
 
 ## Tools
 
-- **Jira:** bug tracking, test cases, workflows
-- **Postman:** API testing, collections, scripts
-- **Playwright:** cross-browser automation, reporting
-- **SQL:** backend data validation
-- **Git & GitHub:** version control, portfolio projects
-- **ChatGPT / AI tools:** test design and documentation support
-- **Mind Maps & Diagrams:** test planning and analysis
-
-## Testing Methodologies
-
-- **Black-Box:** functional, regression, UAT
-- **Exploratory:** risk-based testing
-- **Agile:** Scrum / Kanban
+- **Claude / ChatGPT** – test design, automation drafting, debugging, documentation
+- **Playwright** – cross-browser automation and reporting
+- **Postman** – API testing, collections, scripts
+- **SQL** – data validation, joins, subqueries
+- **Jira** – defect tracking and workflows
+- **Browser DevTools** – network, console, and element inspection
+- **Selenium** – UI automation
+- **Mind maps & diagrams** – test planning and analysis
 
 ---
 
-## Certificates
+## Work Experience
 
-- SEDC Software Testing Certificate – [PDF](https://drive.google.com/file/d/1qiihwgKm7jfKbos8qDT1Iw-Eq8ZBxFBZ/view)
-- Udemy Software Testing Certificate – [PDF](https://drive.google.com/file/d/1YCAoKwOnpPqEccIDndVx9PpUuPGXYvr1/view)
-- Udemy AI & ChatGPT for QA Engineers – [PDF](https://drive.google.com/file/d/1zvTuVAjzTm2h7-DmfeSmzevOel_YQkzY/view)
+### QA Engineer — ANTWEB
+*May 2025 – December 2025*
+- Manual and automated testing for a SaaS platform
+- Designed and executed Playwright test cases
+- API testing with Postman; data validation with SQL
+- Logged, tracked, and retested defects in Jira
+- Collaborated closely with developers and product teams
 
-## Education
+### QA Engineer — Nymph
+*March 2024 – June 2024*
+- Tested a mobile application for functionality and usability
+- Identified, documented, and prioritized defects; verified fixes
 
-### Software Testing Certification
-**SEDC Academy**, Skopje, North Macedonia
+### QA Testing Project — SEDC Academy
 *2023 – 2024*
+- End-to-end testing of an e-commerce platform
+- Created test plans, test cases, and scenarios; smoke, sanity, and regression testing
 
-### Bachelor of Laws (LL.B.)
-**Faculty of Law "Iustinianus Primus"**, Ss. Cyril and Methodius University of Skopje
-*2019 – 2022*
+### QA Tester (Crowdtesting) — uTest
+*July 2022 – Present*
+- Executed real-world test scenarios and reported bugs with clear reproduction steps
+- API testing with Postman; Playwright automation
+- Worked with global QA teams
+
+---
+
+## Education & Certificates
+
+**Software Testing Certification** — SEDC Academy, Skopje (2023 – 2024)
+**Bachelor of Laws (LL.B.)** — Ss. Cyril and Methodius University of Skopje (2019 – 2022)
+
+- [SEDC Software Testing Certificate](https://drive.google.com/file/d/1qiihwgKm7jfKbos8qDT1Iw-Eq8ZBxFBZ/view)
+- [Udemy Software Testing Certificate](https://drive.google.com/file/d/1YCAoKwOnpPqEccIDndVx9PpUuPGXYvr1/view)
+- [Udemy — AI & ChatGPT for QA Engineers](https://drive.google.com/file/d/1zvTuVAjzTm2h7-DmfeSmzevOel_YQkzY/view)
 
 ---
 
 ## Examples of My Work
 
-### Playwright Projects
+### 🤖 AI-Assisted QA
+- [AI QA Prompt Library](./AI-QA-Workflows/PROMPT_LIBRARY.md)
 
-- **End-to-End UI Automation & Testing:** [View on GitHub](https://github.com/KristijanManovski/Portfolio/tree/main/Playwright-Portoflio-Projects-KristijanManovski)
-- [Test Plan – SauceDemo E-commerce Application](https://github.com/KristijanManovski/Portfolio/blob/main/Playwright-Portoflio-Projects-KristijanManovski/TEST_PLAN.md)
+### 🎭 Playwright
+- [End-to-End UI Automation (SauceDemo)](https://github.com/KristijanManovski/Portfolio/tree/main/Playwright-Portoflio-Projects-KristijanManovski)
+- [Test Plan — SauceDemo](https://github.com/KristijanManovski/Portfolio/blob/main/Playwright-Portoflio-Projects-KristijanManovski/TEST_PLAN.md)
 
-### Postman Collections
+### 📬 Postman
+- [FakeStore E-commerce Order Flow](https://raw.githubusercontent.com/KristijanManovski/Portfolio/main/FakeStoreAPI%20E-commerce%20Order%20Flow.postman_collection.json)
+- [Reqres CRUD API Testing](https://raw.githubusercontent.com/KristijanManovski/Portfolio/main/Reqres_CRUD_API_Testing.postman_collection.json)
 
-- **FakeStore E-commerce Order Flow:** [Import Collection](https://raw.githubusercontent.com/KristijanManovski/Portfolio/main/FakeStoreAPI%20E-commerce%20Order%20Flow.postman_collection.json)
-- **Reqres CRUD API Testing:** [Import Collection](https://raw.githubusercontent.com/KristijanManovski/Portfolio/main/Reqres_CRUD_API_Testing.postman_collection.json)
-
-### SQL Queries for QA / Backend Validation
-
+### 🗄️ SQL
 - [SQL Backend Validation Examples](https://github.com/KristijanManovski/Portfolio/blob/main/sql_backend_validation.sql)
 
-### Test Cases (PDF)
+### 📝 Manual Testing Documentation
+- [Sample Test Cases (PDF)](https://drive.google.com/file/d/1JUGL1FKXWOm7jU3-4Y7lSpW3gSXRFQWg/view)
+- [Sample Bug Reports (PDF)](https://drive.google.com/file/d/19lU1UuJr-edkrk2JVZJ7Fm0bnSqsOiJ8/view)
+- [Test Cases in Jira](https://drive.google.com/drive/u/1/folders/14rXB9RmtQkZBn3haMDm0zN-A7u5xxw15)
+- [Bug Reports in Jira](https://drive.google.com/drive/u/1/folders/1Bew6SuZzHfT4LYu-LsCYKRqUSpuPdwdp)
+- [Facebook Exploratory Test Charter](https://drive.google.com/file/d/1BsDQEFa0iL_FA7LokjWumamsE4EJwa_x/view)
 
-- **Sample Manual Test Cases:** [View PDF](https://drive.google.com/file/d/1JUGL1FKXWOm7jU3-4Y7lSpW3gSXRFQWg/view)
-  Structured test cases with clear steps, test data, and expected results.
+### 🧠 Mind Maps
+- [Team-Building Event](https://drive.google.com/file/d/1Qk4G0GGS4Wn7SJXsBYKV1sJ4qkF0nUnd/view)
+- [Twitter/X Functionalities](https://drive.google.com/file/d/1lnWwZrfJWN9heNZD26tOPZMrZvoEPGGW/view)
 
-### Bug Reports (PDF)
-
-- **Sample Bug Reports:** [View PDF](https://drive.google.com/file/d/19lU1UuJr-edkrk2JVZJ7Fm0bnSqsOiJ8/view)
-  Bug reports with severity, priority, steps to reproduce, and evidence.
-
-### Test Cases in Jira
-
-- [Google Drive Folder](https://drive.google.com/drive/u/1/folders/14rXB9RmtQkZBn3haMDm0zN-A7u5xxw15)
-
-### Bug Reports in Jira
-
-- [Google Drive Folder](https://drive.google.com/drive/u/1/folders/1Bew6SuZzHfT4LYu-LsCYKRqUSpuPdwdp)
-
-### Mind Maps
-
-- **Team-Building Event:** [View Mind Map](https://drive.google.com/file/d/1Qk4G0GGS4Wn7SJXsBYKV1sJ4qkF0nUnd/view)
-- **Twitter/X Functionalities:** [View Mind Map](https://drive.google.com/file/d/1lnWwZrfJWN9heNZD26tOPZMrZvoEPGGW/view)
-
-### Test Charter
-
-- **Facebook Exploratory Test Charter:** [View PDF](https://drive.google.com/file/d/1BsDQEFa0iL_FA7LokjWumamsE4EJwa_x/view)
-
-### Capstone Project – E-commerce Platform (SEDC Academy)
-*2023 – 2024*
-
-End-to-end QA of an e-commerce platform: created the test plan, test cases, and scenarios; performed smoke, sanity, and regression testing; documented defects and QA improvement suggestions.
