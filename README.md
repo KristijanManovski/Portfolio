@@ -194,6 +194,9 @@ AI is fast at brainstorming, but it can sound confident and be wrong. Before I u
 - Designed and executed Playwright test cases
 - API testing with Postman; data validation with SQL
 - Logged, tracked, and retested defects in Jira
+- Used AI assistants to draft test scenarios and edge cases from requirements, then reviewed and prioritized them by risk
+- Used AI to speed up Playwright test drafting and to debug failing tests, with every line reviewed before use
+- Used AI to improve the clarity of bug reports and reproduction steps
 - Collaborated closely with developers and product teams
 
 ### QA Engineer — Nymph
@@ -205,6 +208,13 @@ AI is fast at brainstorming, but it can sound confident and be wrong. Before I u
 *July 2022 – Present*
 - Executed real-world test scenarios and reported bugs with clear reproduction steps
 - Worked with global QA teams
+
+### Independent Project — AI-Powered QA Testing & Evaluation Framework
+*2026*
+- Built a test framework combining manual test documentation, Playwright UI automation, API testing, and GitHub Actions CI
+- Created AI evaluation exercises with Promptfoo covering hallucinations, prompt injection, and data leakage
+- Used ChatGPT for AI-assisted test design, bug analysis, and test documentation
+- [View project](https://github.com/KristijanManovski/AI-Powered-QA-Framework)
 
 ---
 
