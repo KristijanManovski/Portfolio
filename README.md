@@ -1,11 +1,14 @@
-# Kristijan Manovski — AI-Augmented QA Engineer
+# Kristijan Manovski
 
-**Manual + automation QA (Playwright, Postman, SQL) who uses AI in daily testing work and knows how to test AI products.**
-I use Claude and ChatGPT to speed up test design, automation, and bug reporting, and I verify everything AI produces before it is used.
+### QA Engineer · Manual & Automation Testing · AI-Assisted QA
 
-📍 Skopje, North Macedonia · 🌍 Open to remote roles worldwide
-📧 kristijan8822@gmail.com
-[📄 CV (PDF)](https://drive.google.com/file/d/1HcHNB5Bbpir_N3ZmIL28npZ3ZX1xj6CE/view) · [🔗 LinkedIn](https://www.linkedin.com/in/kristijan-manovski-734191297)
+I test web, mobile, and API products, and I use AI tools like Claude and ChatGPT to design tests faster and catch edge cases I might miss. I always verify AI output myself before using it. I also know how to test AI-powered features such as chatbots.
+
+- 📍 Skopje, North Macedonia
+- 🌍 Open to remote roles worldwide
+- 📧 kristijan8822@gmail.com
+- 📄 [Download my CV (PDF)](https://drive.google.com/file/d/1HcHNB5Bbpir_N3ZmIL28npZ3ZX1xj6CE/view)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/kristijan-manovski-734191297)
 
 ---
 
@@ -22,7 +25,7 @@ I use Claude and ChatGPT to speed up test design, automation, and bug reporting,
 
 ## About Me
 
-QA Engineer with hands-on experience in manual, API, and automated testing for web and mobile products. I combine a solid testing foundation (risk-based thinking, exploratory testing, clear documentation) with AI tools that make me faster, without giving up accountability for quality.
+QA Engineer with hands-on experience in manual, API, and automated testing. I focus on risk-based testing, clear documentation, and close collaboration with developers and product teams. AI tools help me work faster, but quality decisions always stay with me.
 
 ---
 
@@ -185,12 +188,15 @@ Testing AI products is different from testing classic software: output is non-de
 
 ## Skills
 
-**Testing:** Manual Testing · Exploratory · Smoke · Sanity · Regression · Test Design · Risk-Based Testing
-**API & Automation:** Postman · Playwright (JavaScript)
-**AI for QA:** Claude · ChatGPT · Generative AI for test design · Prompt Engineering · Testing AI/LLM applications
-**Data & Debugging:** SQL · Browser DevTools
-**Process:** Scrum · Kanban · Jira
-**Soft skills:** Communication · Problem-Solving · Attention to Detail · Critical Thinking
+| Area | Skills |
+|---|---|
+| **Manual Testing** | Functional · Regression · Smoke & Sanity · Exploratory · Risk-Based Testing |
+| **Test Documentation** | Test Plans · Test Cases · Bug Reports |
+| **Automation & API** | Playwright (JavaScript) · Postman · API Testing |
+| **AI for QA** | Claude · ChatGPT · Prompt Engineering · AI-Assisted Test Design · Testing AI/LLM Applications |
+| **Data & Debugging** | SQL · Browser DevTools |
+| **Tools & Process** | Jira · Scrum · Kanban |
+| **Soft Skills** | Communication · Problem-Solving · Attention to Detail · Critical Thinking |
 
 ---
 
