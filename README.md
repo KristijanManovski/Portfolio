@@ -66,90 +66,7 @@ A QA portfolio project that combines manual testing, UI automation, API testing,
 
 **My rules:** verify everything · never paste real customer data or credentials · use specific prompts · keep human judgment.
 
-<details>
-<summary><b>📚 AI QA Prompt Library</b> (click to open)</summary>
-
-<br>
-
-Replace the `[brackets]` with real context.
-
-**1. Requirement review**
-```
-Act as a senior QA engineer. Review this user story and acceptance criteria.
-List: (1) ambiguities, (2) missing acceptance criteria, (3) risks,
-(4) questions I should ask the product owner. Be concise.
-
-[paste story]
-```
-
-**2. Test case generation**
-```
-Act as a QA engineer. Write test cases for [feature] in table format:
-ID | Title | Preconditions | Steps | Expected result | Priority.
-Cover positive, negative, and boundary scenarios.
-Do not invent behavior that is not in the requirements. Mark assumptions.
-
-[paste requirements]
-```
-
-**3. Edge cases**
-```
-For [feature/field], list edge cases and negative inputs I might miss:
-boundary values, special characters, empty/null, very long input,
-permissions, concurrency, network failure, and locale/timezone issues.
-Group by risk (high/medium/low).
-```
-
-**4. Exploratory test charter**
-```
-Create 5 exploratory test charters for [feature] using the format:
-Explore [area] with [resources/tools] to discover [information].
-Add a suggested time-box and risk focus for each.
-```
-
-**5. Bug report polishing**
-```
-Rewrite this bug report so it is clear and reproducible.
-Keep all facts exactly as written. Do not add details I did not provide.
-Format: Title | Environment | Steps to reproduce | Actual result |
-Expected result | Severity | Notes.
-
-[paste raw notes]
-```
-
-**6. Playwright test drafting**
-```
-Write a Playwright (JavaScript) test for this scenario using the Page Object
-pattern, role-based locators, and web-first assertions. No fixed waits.
-
-Scenario: [describe]
-Page structure / selectors: [paste]
-```
-
-**7. Postman assertions**
-```
-Given this API response, write Postman test scripts (pm.test) that check:
-status code, response time, required fields, data types, and key business
-rules. Add negative cases for 400/401/404.
-
-[paste sample response, no real data]
-```
-
-**8. SQL validation**
-```
-Write SQL to verify that [business rule] holds in these tables: [paste schema].
-Return rows that VIOLATE the rule. Explain each query in one line.
-```
-
-**9. Error explanation**
-```
-Explain this browser console / network error in simple terms, list the most
-likely causes, and tell me what to check next in DevTools:
-
-[paste error, remove tokens and personal data]
-```
-
-</details>
+📚 My prompts for QA work: [AI QA Prompt Library](./PROMPT_LIBRARY.md)
 
 <details>
 <summary><b>🔬 How I review AI-generated tests</b> (click to open)</summary>
@@ -231,9 +148,9 @@ AI is fast at brainstorming, but it can sound confident and be wrong. Before I u
 
 ## More Projects
 
-### 🎭 Playwright
-- [End-to-End UI Automation (SauceDemo)](https://github.com/KristijanManovski/Portfolio/tree/main/Playwright-Portoflio-Projects-KristijanManovski)
-- [Test Plan — SauceDemo](https://github.com/KristijanManovski/Portfolio/blob/main/Playwright-Portoflio-Projects-KristijanManovski/TEST_PLAN.md)
+### 🎭 Earlier Playwright Project
+- [UI Automation (SauceDemo)](https://github.com/KristijanManovski/Portfolio/tree/main/playwright-saucedemo)
+- [Test Plan — SauceDemo](https://github.com/KristijanManovski/Portfolio/blob/main/playwright-saucedemo/TEST_PLAN.md)
 
 ### 📬 Postman
 - [FakeStore E-commerce Order Flow](https://github.com/KristijanManovski/Portfolio/blob/main/FakeStoreAPI%20E-commerce%20Order%20Flow.postman_collection.json)
@@ -242,56 +159,69 @@ AI is fast at brainstorming, but it can sound confident and be wrong. Before I u
 ### 🗄️ SQL
 - [SQL Backend Validation Examples](https://github.com/KristijanManovski/Portfolio/blob/main/sql_backend_validation.sql)
 
-### 📝 Manual Testing — SauceDemo (https://www.saucedemo.com)
+### 📝 Manual Testing
 
 <details>
-<summary><b>Test Cases</b> (click to open)</summary>
+<summary><b>Test Cases: The Internet</b> (https://the-internet.herokuapp.com) · click to open</summary>
 
 <br>
 
-**Test users:** `standard_user`, `locked_out_user` (password for all: `secret_sauce`) · **Environment:** Chrome (latest)
+**Test data:** username `tomsmith`, password `SuperSecretPassword!` · **Environment:** Chrome (latest)
 
 | ID | Title | Steps | Expected result | Priority |
 |---|---|---|---|---|
-| TC-LOGIN-01 | Login with valid credentials | Enter `standard_user` + `secret_sauce`, click Login | Inventory page opens | High |
-| TC-LOGIN-02 | Login with locked-out user | Enter `locked_out_user` + `secret_sauce`, click Login | Error says the user has been locked out; stays on login page | High |
-| TC-LOGIN-03 | Login with wrong password | Enter `standard_user` + wrong password | Error: username and password do not match | High |
-| TC-LOGIN-04 | Login with empty username | Leave username empty, enter password | Error: "Username is required" | Medium |
-| TC-LOGIN-05 | Login with empty password | Enter username, leave password empty | Error: "Password is required" | Medium |
-| TC-INV-01 | Sort by price (low to high) | Select "Price (low to high)" | Products ordered from lowest to highest price | Medium |
-| TC-CART-01 | Add product to cart | Click "Add to cart" on any product | Button changes to "Remove"; cart badge shows 1 | High |
-| TC-CART-02 | Remove product from cart | Open cart, click Remove | Item disappears; badge is gone | High |
-| TC-CHK-01 | Complete a purchase | Cart → Checkout → fill the form → Finish | "Thank you for your order!" is displayed | High |
-| TC-CHK-02 | Checkout without first name | Leave first name empty, Continue | Error: "First Name is required" | Medium |
-| TC-CHK-03 | Checkout without postal code | Leave postal code empty, Continue | Error: "Postal Code is required" | Medium |
-| TC-NAV-01 | Logout | Menu → Logout | Returns to login page | Medium |
+| TC-INT-01 | Login with valid credentials | Open `/login`, enter valid username and password, click Login | Secure Area page opens; message "You logged into a secure area!" is shown | High |
+| TC-INT-02 | Login with invalid username | Open `/login`, enter a wrong username and any password, click Login | Message "Your username is invalid!" is shown; user stays on the login page | High |
+| TC-INT-03 | Login with wrong password | Open `/login`, enter `tomsmith` and a wrong password, click Login | Message "Your password is invalid!" is shown; user stays on the login page | High |
+| TC-INT-04 | Add and remove elements | Open `/add_remove_elements/`, click "Add Element", then click the new "Delete" button | A Delete button appears after adding, and disappears after clicking it | Medium |
+| TC-INT-05 | Select a dropdown option | Open `/dropdown`, select "Option 2" | "Option 2" is shown as the selected value | Low |
 
 </details>
 
 <details>
-<summary><b>Bug Reports</b> (click to open)</summary>
+<summary><b>Test Cases: Automation Exercise</b> (https://automationexercise.com) · click to open</summary>
 
 <br>
 
-Found with the intentionally flawed `problem_user` (password: `secret_sauce`). Environment: Chrome (latest).
+**Environment:** Chrome (latest). No account needed for these cases.
 
-**BUG-001 — All products show the same image** · Severity: Medium
-1. Log in as `problem_user`
-2. Look at the product images on the inventory page
+| ID | Title | Steps | Expected result | Priority |
+|---|---|---|---|---|
+| TC-AE-01 | Login with incorrect credentials | Click "Signup / Login", enter an unregistered email and any password, click Login | Error "Your email or password is incorrect!" is shown | High |
+| TC-AE-02 | Search for a product | Open "Products", enter a product name (for example "top") in the search field, click Search | "Searched Products" section opens with items matching the search | High |
+| TC-AE-03 | Add a product to the cart | Open "Products", hover over the first product, click "Add to cart", then "View Cart" | The product is in the cart with its price, quantity 1, and correct total | High |
+| TC-AE-04 | Add two products to the cart | Add the first product, click "Continue Shopping", add the second product, open the cart | Both products are listed with correct prices and totals | Medium |
+| TC-AE-05 | Subscribe from the footer | Scroll to the footer, enter an email in "Subscription", click the arrow button | Message "You have been successfully subscribed!" is shown | Low |
 
-*Actual:* every product shows the same image. *Expected:* each product shows its own image.
+</details>
 
-**BUG-002 — Sorting does not change product order** · Severity: Medium
-1. Log in as `problem_user`
-2. Select "Price (low to high)" in the sort dropdown
+<details>
+<summary><b>Bug Reports</b> (found on practice sites with intentional defects) · click to open</summary>
 
-*Actual:* the product order does not change. *Expected:* products are sorted by price.
+<br>
 
-**BUG-003 — Last Name cannot be entered in checkout** · Severity: High (blocks the purchase)
-1. Log in as `problem_user` and add a product to the cart
-2. Cart → Checkout
-3. Type a value into the "Last Name" field
+Environment for all bugs: Chrome (latest), https://the-internet.herokuapp.com
 
-*Actual:* the Last Name field does not keep the typed value and checkout cannot be completed. *Expected:* the field accepts input and the order can be completed.
+**BUG-001: Login error messages reveal which field is wrong** · Severity: Medium (security)
+1. Open `/login`
+2. Enter a wrong username and any password, click Login
+3. Note the message, then enter `tomsmith` with a wrong password and click Login again
+
+*Actual:* two different messages appear ("Your username is invalid!" and "Your password is invalid!"), so an attacker can tell which usernames exist.
+*Expected:* one generic message for both cases, for example "Your username or password is invalid."
+
+**BUG-002: Images on the Broken Images page do not load** · Severity: Low
+1. Open `/broken_images`
+2. Look at the images on the page, then check the Network tab in DevTools
+
+*Actual:* some images show the broken-image icon and their requests fail.
+*Expected:* all images load.
+
+**BUG-003: JavaScript error on page load** · Severity: Low
+1. Open `/javascript_error`
+2. Open the Console tab in DevTools
+
+*Actual:* a JavaScript error is logged when the page loads.
+*Expected:* no errors in the console.
 
 </details>
