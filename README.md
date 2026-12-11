@@ -3,7 +3,7 @@
 
 ### QA Engineer · Manual & Automation Testing · AI-Assisted QA
 
-Manual QA with some automation in Playwright and API testing in Postman. I use Claude and ChatGPT to help with test design, but I check everything they write against the real app. My latest projects are about testing AI chatbots.
+QA professional with practical experience in manual testing, plus Playwright automation and API testing in Postman. I am expanding my skills in AI testing and LLM evaluation, with a focus on practical software quality.
 
 - North Macedonia
 - Open to remote roles worldwide
@@ -30,7 +30,7 @@ Manual QA with some automation in Playwright and API testing in Postman. I use C
 
 ## About Me
 
-I started testing in 2022 with crowdtesting, then did the SEDC QA course and worked at Nymph and ANTWEB. Most of my work is manual testing, plus Playwright and Postman when a project needs them. Lately I've been learning how to test AI tools, since their answers can change every time you ask.
+I started testing in 2022 through crowdtesting, completed the SEDC QA course, and gained professional experience at Nymph and ANTWEB. I enjoy analyzing systems, identifying issues, and using practical testing methods and tools to improve software quality.
 
 ---
 
