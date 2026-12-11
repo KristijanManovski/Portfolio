@@ -30,7 +30,7 @@ QA professional with practical experience in manual testing, plus Playwright aut
 
 ## About Me
 
-I started testing in 2022 through crowdtesting, completed the SEDC QA course, and gained professional experience at Nymph and ANTWEB. I enjoy analyzing systems, identifying issues, and using practical testing methods and tools to improve software quality.
+I am an analytical and adaptable QA professional who focuses on understanding how applications work, finding issues, and improving software quality. I am continuously developing my skills in automation, API testing, and AI-powered QA, while staying focused on practical testing and problem-solving.
 
 ---
 
