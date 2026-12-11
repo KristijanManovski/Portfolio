@@ -24,7 +24,6 @@ Manual QA with some automation in Playwright and API testing in Postman. I use C
 - [Work Experience](#work-experience)
 - [Education & Certificates](#education--certificates)
 - [Earlier Work](#earlier-work)
-- [Manual Testing Examples](#manual-testing-examples)
 
 ---
 
@@ -186,6 +185,8 @@ AI is fast at brainstorming, but it can sound confident and be wrong. Before I u
 
 ## Earlier Work
 
+Smaller projects and examples from before the main projects above.
+
 ### Playwright (SauceDemo)
 - [UI Automation](https://github.com/KristijanManovski/Portfolio/tree/main/playwright-saucedemo)
 - [Test Plan](https://github.com/KristijanManovski/Portfolio/blob/main/playwright-saucedemo/TEST_PLAN.md)
@@ -197,10 +198,7 @@ AI is fast at brainstorming, but it can sound confident and be wrong. Before I u
 ### SQL
 - [SQL Backend Validation Examples](https://github.com/KristijanManovski/Portfolio/blob/main/sql_backend_validation.sql)
 
----
-
-## Manual Testing Examples
-
+### Manual Testing
 Short examples of test cases and bug reports on public practice sites.
 
 <details>
