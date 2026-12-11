@@ -1,3 +1,4 @@
+
 # Kristijan Manovski
 
 ### QA Engineer · Manual & Automation Testing · AI-Assisted QA
@@ -177,9 +178,9 @@ AI is fast at brainstorming, but it can sound confident and be wrong. Before I u
 
 **Certificates**
 
-- [SEDC Software Testing Certificate](https://drive.google.com/file/d/1qiihwgKm7jfKbos8qDT1Iw-Eq8ZBxFBZ/view)
-- [Udemy Software Testing Certificate](https://drive.google.com/file/d/1YCAoKwOnpPqEccIDndVx9PpUuPGXYvr1/view)
-- [Udemy — AI & ChatGPT for QA Engineers](https://drive.google.com/file/d/1zvTuVAjzTm2h7-DmfeSmzevOel_YQkzY/view)
+- [SEDC Software Testing Certificate](./certificates/Qinshift-Academy-Software-Testing-Certificate.pdf)
+- [Complete 2024 Software Testing Bootcamp Certificate](./certificates/Complete-2024-Software-Testing-Bootcamp-Certificate.pdf)
+- [AI & ChatGPT for QA Engineers Certificate](./certificates/AI-and-ChatGPT-for-QA-Engineers-Certificate.pdf)
 
 ---
 
