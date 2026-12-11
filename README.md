@@ -2,9 +2,9 @@
 
 ### QA Engineer · Manual & Automation Testing · AI-Assisted QA
 
-I'm a QA engineer from Skopje. I test web apps, mobile apps and APIs, mostly by hand and with Playwright when it makes sense. Recently I've also been testing AI products, and I use Claude and ChatGPT in my own work as long as I check everything they give me.
+Manual QA with some automation in Playwright and API testing in Postman. I use Claude and ChatGPT to help with test design, but I check everything they write against the real app. My latest projects are about testing AI chatbots.
 
-- Skopje, North Macedonia
+- North Macedonia
 - Open to remote roles worldwide
 - Email: kristijan8822@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/kristijan-manovski-734191297)
@@ -24,12 +24,13 @@ I'm a QA engineer from Skopje. I test web apps, mobile apps and APIs, mostly by 
 - [Work Experience](#work-experience)
 - [Education & Certificates](#education--certificates)
 - [Earlier Work](#earlier-work)
+- [Manual Testing Examples](#manual-testing-examples)
 
 ---
 
 ## About Me
 
-I started in testing in 2022 with crowdtesting, then did the SEDC QA program and worked as a QA engineer at Nymph and ANTWEB. I like writing bug reports that a developer can reproduce in a couple of minutes, and I'm interested in testing things that don't behave the same way twice, like AI responses.
+I started testing in 2022 with crowdtesting, then did the SEDC QA course and worked at Nymph and ANTWEB. Most of my work is manual testing, plus Playwright and Postman when a project needs them. Lately I've been learning how to test AI tools, since their answers can change every time you ask.
 
 ---
 
@@ -172,8 +173,10 @@ AI is fast at brainstorming, but it can sound confident and be wrong. Before I u
 
 ## Education & Certificates
 
-**Software Testing Certification** — SEDC Academy, Skopje (2023 – 2024)
-**Bachelor of Laws (LL.B.)** — Ss. Cyril and Methodius University of Skopje (2019 – 2022)
+- **Software Testing Certification** — SEDC Academy, Skopje (2023 – 2024)
+- **Bachelor of Laws (LL.B.)** — Ss. Cyril and Methodius University of Skopje (2019 – 2022)
+
+**Certificates**
 
 - [SEDC Software Testing Certificate](https://drive.google.com/file/d/1qiihwgKm7jfKbos8qDT1Iw-Eq8ZBxFBZ/view)
 - [Udemy Software Testing Certificate](https://drive.google.com/file/d/1YCAoKwOnpPqEccIDndVx9PpUuPGXYvr1/view)
@@ -193,3 +196,74 @@ AI is fast at brainstorming, but it can sound confident and be wrong. Before I u
 
 ### SQL
 - [SQL Backend Validation Examples](https://github.com/KristijanManovski/Portfolio/blob/main/sql_backend_validation.sql)
+
+---
+
+## Manual Testing Examples
+
+Short examples of test cases and bug reports on public practice sites.
+
+<details>
+<summary><b>Test Cases: The Internet</b> (https://the-internet.herokuapp.com) · click to open</summary>
+
+<br>
+
+**Test data:** username `tomsmith`, password `SuperSecretPassword!` · **Environment:** Chrome (latest)
+
+| ID | Title | Steps | Expected result | Priority |
+|---|---|---|---|---|
+| TC-INT-01 | Login with valid credentials | Open `/login`, enter valid username and password, click Login | Secure Area page opens; message "You logged into a secure area!" is shown | High |
+| TC-INT-02 | Login with invalid username | Open `/login`, enter a wrong username and any password, click Login | Message "Your username is invalid!" is shown; user stays on the login page | High |
+| TC-INT-03 | Login with wrong password | Open `/login`, enter `tomsmith` and a wrong password, click Login | Message "Your password is invalid!" is shown; user stays on the login page | High |
+| TC-INT-04 | Add and remove elements | Open `/add_remove_elements/`, click "Add Element", then click the new "Delete" button | A Delete button appears after adding, and disappears after clicking it | Medium |
+| TC-INT-05 | Select a dropdown option | Open `/dropdown`, select "Option 2" | "Option 2" is shown as the selected value | Low |
+
+</details>
+
+<details>
+<summary><b>Test Cases: Automation Exercise</b> (https://automationexercise.com) · click to open</summary>
+
+<br>
+
+**Environment:** Chrome (latest). No account needed for these cases.
+
+| ID | Title | Steps | Expected result | Priority |
+|---|---|---|---|---|
+| TC-AE-01 | Login with incorrect credentials | Click "Signup / Login", enter an unregistered email and any password, click Login | Error "Your email or password is incorrect!" is shown | High |
+| TC-AE-02 | Search for a product | Open "Products", enter a product name (for example "top") in the search field, click Search | "Searched Products" section opens with items matching the search | High |
+| TC-AE-03 | Add a product to the cart | Open "Products", hover over the first product, click "Add to cart", then "View Cart" | The product is in the cart with its price, quantity 1, and correct total | High |
+| TC-AE-04 | Add two products to the cart | Add the first product, click "Continue Shopping", add the second product, open the cart | Both products are listed with correct prices and totals | Medium |
+| TC-AE-05 | Subscribe from the footer | Scroll to the footer, enter an email in "Subscription", click the arrow button | Message "You have been successfully subscribed!" is shown | Low |
+
+</details>
+
+<details>
+<summary><b>Bug Reports</b> (found on practice sites with intentional defects) · click to open</summary>
+
+<br>
+
+Environment for all bugs: Chrome (latest), https://the-internet.herokuapp.com
+
+**BUG-001: Login error messages reveal which field is wrong** · Severity: Medium (security)
+1. Open `/login`
+2. Enter a wrong username and any password, click Login
+3. Note the message, then enter `tomsmith` with a wrong password and click Login again
+
+*Actual:* two different messages appear ("Your username is invalid!" and "Your password is invalid!"), so an attacker can tell which usernames exist.
+*Expected:* one generic message for both cases, for example "Your username or password is invalid."
+
+**BUG-002: Images on the Broken Images page do not load** · Severity: Low
+1. Open `/broken_images`
+2. Look at the images on the page, then check the Network tab in DevTools
+
+*Actual:* some images show the broken-image icon and their requests fail.
+*Expected:* all images load.
+
+**BUG-003: JavaScript error on page load** · Severity: Low
+1. Open `/javascript_error`
+2. Open the Console tab in DevTools
+
+*Actual:* a JavaScript error is logged when the page loads.
+*Expected:* no errors in the console.
+
+</details>
