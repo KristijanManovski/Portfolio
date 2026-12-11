@@ -1,227 +1,263 @@
+
 # Kristijan Manovski
 
-### QA Engineer · Manual & Automation Testing · AI-Assisted QA
+### QA Engineer | Manual Testing | API Testing | Test Automation | AI Testing
 
-I test web, mobile, and API products, and I use AI tools like Claude and ChatGPT to design tests faster and catch edge cases I might miss. I always verify AI output myself before using it. I also build test frameworks, including exercises for evaluating AI responses.
+QA Engineer focused on manual testing, with practical experience in API testing, test automation fundamentals, and AI-assisted quality assurance.
 
-- 📍 Skopje, North Macedonia
-- 🌍 Open to remote roles worldwide
-- 📧 kristijan8822@gmail.com
-- 🔗 [LinkedIn](https://www.linkedin.com/in/kristijan-manovski-734191297)
+I enjoy understanding how applications behave, designing meaningful test scenarios, identifying defects, and documenting results clearly. I also use AI tools to support test design and evaluation, while independently reviewing and verifying the results.
 
-<!-- When your new CV is ready, add this line to the list above:
-- 📄 [Download my CV (PDF)](./Kristijan_Manovski_QA_Engineer_CV.pdf)
--->
+- Location: Skopje, North Macedonia
+- Open to: QA opportunities in North Macedonia and fully remote positions
+- Email: kristijan8822@gmail.com
+- LinkedIn: [Kristijan Manovski](https://www.linkedin.com/in/kristijan-manovski-734191297)
 
 ---
 
-## Contents
+## Portfolio Overview
 
-- [About Me](#about-me)
-- [Featured Project](#featured-project)
-- [AI in My QA Work](#ai-in-my-qa-work)
-- [Skills](#skills)
-- [Work Experience](#work-experience)
-- [Education & Certificates](#education--certificates)
-- [More Projects](#more-projects)
+My portfolio contains four main QA projects demonstrating practical work across manual testing, API testing, test automation, and AI application evaluation.
 
----
-
-## About Me
-
-QA Engineer with hands-on experience in manual, API, and automated testing. I focus on risk-based testing, clear documentation, and close collaboration with developers and product teams. AI tools help me work faster, but quality decisions always stay with me.
-
----
-
-## Featured Project
-
-### ⭐ [AI-Powered QA Testing & Evaluation Framework](https://github.com/KristijanManovski/AI-Powered-QA-Framework)
-
-A QA portfolio project that combines manual testing, UI automation, API testing, AI evaluation exercises, and CI in one repository.
-
-| Area | What I built | Tools |
+| Project | Testing Focus | Main Technologies |
 |---|---|---|
-| **Manual testing** | Test cases, test scenarios, and bug reports for a fictional e-commerce app (ShopSmart): [test-cases](https://github.com/KristijanManovski/AI-Powered-QA-Framework/tree/main/test-cases) · [bug-reports](https://github.com/KristijanManovski/AI-Powered-QA-Framework/tree/main/bug-reports) | Test design, boundary analysis |
-| **UI automation** | Automated end-to-end tests on SauceDemo: login, inventory, cart, checkout, cross-browser runs: [tests](https://github.com/KristijanManovski/AI-Powered-QA-Framework/tree/main/tests) | Playwright, JavaScript, Node.js |
-| **API testing** | REST API tests (GET, POST, PUT, PATCH, DELETE) and authentication checks: [api-tests](https://github.com/KristijanManovski/AI-Powered-QA-Framework/tree/main/api-tests) | Playwright, Postman, JSONPlaceholder, httpbin |
-| **AI evaluation** | Test datasets for hallucination, prompt injection, data leakage, and robustness: [ai-evaluation](https://github.com/KristijanManovski/AI-Powered-QA-Framework/tree/main/ai-evaluation) · [ai-testing](https://github.com/KristijanManovski/AI-Powered-QA-Framework/tree/main/ai-testing) | Promptfoo, ChatGPT |
-| **CI/CD** | Automated test runs on every push: [workflows](https://github.com/KristijanManovski/AI-Powered-QA-Framework/tree/main/.github/workflows) | GitHub Actions |
-
-> **Honest scope:** the AI evaluation exercises use predefined datasets and mock responses, not a live AI model. ShopSmart is a fictional app used for manual test documentation. Playwright tests run against the public SauceDemo demo site.
+| [AI-Powered QA Framework](https://github.com/KristijanManovski/AI-Powered-QA-Framework) | Manual QA, UI Automation, API Testing, AI Evaluation, CI | Playwright, JavaScript, Postman, Promptfoo, GitHub Actions |
+| [AI Product Testing & Evaluation](https://github.com/KristijanManovski/ai-product-testing-evaluation) | Manual testing of AI responses and conversational behavior | ChatGPT, Test Documentation |
+| [AI Customer Support Agent Testing](https://github.com/KristijanManovski/ai-customer-support-testing) | Functional testing, defect reporting, retesting | ChatGPT, Manual QA |
+| [OrangeHRM Manual QA](https://github.com/KristijanManovski/orangehrm-manual-qa) | Enterprise application testing, regression testing | Manual QA, Test Documentation |
 
 ---
 
-## AI in My QA Work
+## Featured Projects
 
-**AI drafts, I verify.** AI helps me move faster. Judgment about risk, priority, and "is this really a bug?" stays with me.
+### 1. AI-Powered QA Testing & Evaluation Framework
 
-| QA activity | How AI helps | What I do myself |
-|---|---|---|
-| Requirements analysis | Finds ambiguities and missing criteria | Confirm with the product owner |
-| Test design | Suggests edge, negative, and boundary cases | Prioritize by risk, remove duplicates |
-| Automation (Playwright) | Drafts locators and test scaffolding | Run, review, and refactor every line |
-| API testing (Postman) | Suggests scenarios and assertions | Validate against the real API contract |
-| Bug reports | Improves structure and wording | Reproduce the bug and attach evidence |
-| Debugging | Explains console and network errors | Verify in DevTools and documentation |
+**Main portfolio project**
 
-**My rules:** verify everything · never paste real customer data or credentials · use specific prompts · keep human judgment.
+[View Repository](https://github.com/KristijanManovski/AI-Powered-QA-Framework)
 
-📚 My prompts for QA work: [AI QA Prompt Library](./PROMPT_LIBRARY.md)
+A comprehensive QA portfolio project combining manual test documentation, UI automation, REST API testing, AI evaluation exercises, and continuous integration.
 
-<details>
-<summary><b>🔬 How I review AI-generated tests</b> (click to open)</summary>
+**What it demonstrates:**
+- Manual test cases and bug reports for a fictional e-commerce application (ShopSmart).
+- End-to-end UI automation against the SauceDemo application.
+- REST API testing covering GET, POST, PUT, PATCH, and DELETE.
+- AI evaluation exercises covering hallucinations, prompt injection, data leakage, and robustness.
+- AI-assisted test design, bug analysis, and test documentation.
+- Automated test execution through GitHub Actions.
 
-<br>
+**Technologies:** Playwright, JavaScript, Node.js, Postman, Promptfoo, GitHub Actions, ChatGPT.
 
-AI is fast at brainstorming, but it can sound confident and be wrong. Before I use any AI-generated test, I check:
-
-1. **Expected results.** AI often guesses error messages and behavior. I compare them with the real application.
-2. **Duplicates.** Many suggested cases test the same thing. I merge them.
-3. **Missing risk.** AI covers generic cases well, but not always the business-critical ones. I add those myself.
-4. **Test data.** I make sure it is fake, valid for the system, and safe.
-5. **Stability (automation).** I run AI-written Playwright code several times, remove fixed waits, and check that assertions test real behavior.
-
-**Example of a typical AI mistake:** for a checkout form, AI may expect an error like "Please enter your first name", while the real application shows "Error: First Name is required". I always verify on the real site before writing the final test case.
-
-</details>
+**Project limitations:** AI evaluation exercises use predefined datasets and mock responses rather than a live AI model. ShopSmart is fictional and used for manual test documentation. UI automation runs against the public SauceDemo demo application.
 
 ---
 
-## Skills
+### 2. AI Product Testing & Evaluation
 
-| Area | Skills |
+[View Repository](https://github.com/KristijanManovski/ai-product-testing-evaluation)
+
+An independent manual QA project evaluating the behavior of an AI-powered conversational application.
+
+**Testing areas:**
+- Input validation and message handling.
+- Response relevance and completeness.
+- Factual accuracy.
+- Conversational context understanding.
+- Ambiguous input handling.
+- Response consistency and robustness.
+- Synthetic personal data handling.
+
+**Execution summary:**
+- 12 test cases executed.
+- 12 Passed.
+- 0 Failed.
+- 0 Blocked.
+
+**Testing approach:** Manual testing with documented expected results, actual results, and supporting evidence.
+
+This is an independent portfolio exercise, not an official product audit.
+
+---
+
+### 3. AI Customer Support Agent Testing
+
+[View Repository](https://github.com/KristijanManovski/ai-customer-support-testing)
+
+A manual QA project evaluating a simulated AI customer support agent for a fictional e-commerce company called ShopEase.
+
+**Testing areas:**
+- General customer inquiries.
+- Order and delivery questions.
+- Returns and refunds.
+- Missing customer information.
+- Customer complaint handling.
+- Support scope limitations.
+- Conversation context retention.
+- Defect reporting and retesting.
+
+**Execution summary:**
+- 10 test cases executed.
+- 9 Passed.
+- 1 Failed during initial execution.
+- Additional retesting completed for the failed case, which passed on retest.
+
+**Testing approach:** Manual functional testing using predefined test cases and documented execution results.
+
+**Limitation:** ShopEase is fictional. No real customer accounts, order databases, or support integrations were connected.
+
+---
+
+### 4. OrangeHRM Manual QA
+
+[View Repository](https://github.com/KristijanManovski/orangehrm-manual-qa)
+
+A structured manual QA project performed against the OrangeHRM Open Source Demo application.
+
+**Tested modules:**
+- Admin
+- PIM
+- Leave Management
+
+**QA activities:**
+- Test planning and test strategy.
+- Test scenario design.
+- Detailed test case creation.
+- Functional and negative testing.
+- Test execution and evidence collection.
+- Regression testing.
+- Test reporting and documentation.
+
+**Execution summary:**
+- 79 documented test scenarios.
+- 16 detailed test cases executed.
+- 14 Passed.
+- 2 Blocked.
+- 0 Failed.
+- 6 regression checks: 5 Passed and 1 Blocked.
+
+The blocked cases were affected by unavailable application test data. No confirmed defects were identified during the documented execution.
+
+---
+
+## Technical Skills
+
+| Category | Skills and Tools |
 |---|---|
-| **Manual Testing** | Functional · Regression · Smoke & Sanity · Exploratory · Risk-Based Testing |
-| **Test Documentation** | Test Plans · Test Cases · Bug Reports |
-| **Automation & API** | Playwright (JavaScript) · Node.js · Postman · API Testing |
-| **AI for QA** | Claude · ChatGPT · Prompt Engineering · AI-Assisted Test Design |
-| **AI Evaluation** | Promptfoo · Hallucination Testing · Prompt Injection Testing · LLM Evaluation Basics |
-| **CI/CD** | GitHub Actions · Git & GitHub |
-| **Data & Debugging** | SQL · Browser DevTools |
-| **Tools & Process** | Jira · Scrum · Kanban |
-| **Soft Skills** | Communication · Problem-Solving · Attention to Detail · Critical Thinking |
+| Manual QA | Functional Testing, Regression Testing, Smoke Testing, Exploratory Testing, Negative Testing |
+| Test Documentation | Test Plans, Test Scenarios, Test Cases, Bug Reports, Test Execution Reports |
+| API Testing | Postman, REST API, CRUD Operations, HTTP Status Codes, JSON |
+| Test Automation | Playwright, JavaScript, Node.js, Selenium Fundamentals |
+| AI Testing | Promptfoo, AI Evaluation, Hallucination Testing, Prompt Injection Testing, AI-Assisted QA |
+| CI/CD & Version Control | Git, GitHub, GitHub Actions |
+| Database & Debugging | SQL Fundamentals, Browser DevTools |
+| QA Tools & Process | Jira, Azure DevOps Test Plans, Agile / Scrum |
+
+---
+
+## AI-Assisted QA Approach
+
+I use AI tools to support QA activities, not to replace independent testing and judgment.
+
+Examples include:
+
+- Reviewing requirements and identifying potential ambiguities.
+- Generating ideas for positive, negative, and edge-case scenarios.
+- Drafting test cases and improving documentation.
+- Supporting bug analysis and troubleshooting.
+- Evaluating AI-generated responses for accuracy, relevance, and consistency.
+
+AI-generated output is reviewed and verified before being used in testing documentation or automation.
 
 ---
 
 ## Work Experience
 
 ### QA Engineer — ANTWEB
-*May 2025 – December 2025*
-- Manual and automated testing for a SaaS platform
-- Designed and executed Playwright test cases
-- API testing with Postman; data validation with SQL
-- Logged, tracked, and retested defects in Jira
-- Used AI assistants to draft test scenarios and edge cases from requirements, then reviewed and prioritized them by risk
-- Used AI to speed up Playwright test drafting and to debug failing tests, with every line reviewed before use
-- Used AI to improve the clarity of bug reports and reproduction steps
-- Collaborated closely with developers and product teams
+**May 2025 – December 2025**
+
+- Performed manual and automated testing for a SaaS platform.
+- Designed and executed UI automation tests.
+- Conducted REST API testing using Postman.
+- Performed data validation using SQL.
+- Reported, tracked, and retested defects in Jira.
+- Collaborated with developers and product teams.
+- Used AI tools to support test design, debugging, and documentation.
 
 ### QA Engineer — Nymph
-*March 2024 – June 2024*
-- Tested a mobile application for functionality and usability
-- Documented and prioritized defects; verified fixes
+**March 2024 – June 2024**
 
-### QA Tester (Crowdtesting) — uTest
-*July 2022 – Present*
-- Executed real-world test scenarios and reported bugs with clear reproduction steps
-- Worked with global QA teams
+- Performed functional and usability testing of a mobile application.
+- Identified and documented application defects.
+- Verified fixes and supported quality improvements.
 
-### Independent Project — AI-Powered QA Testing & Evaluation Framework
-*2026*
-- Built a test framework combining manual test documentation, Playwright UI automation, API testing, and GitHub Actions CI
-- Created AI evaluation exercises with Promptfoo covering hallucinations, prompt injection, and data leakage
-- Used ChatGPT for AI-assisted test design, bug analysis, and test documentation
-- [View project](https://github.com/KristijanManovski/AI-Powered-QA-Framework)
+### QA Tester — uTest
+**July 2022 – Present**
+
+- Practiced real-world software testing scenarios.
+- Reported defects with clear reproduction steps.
+- Developed practical knowledge of exploratory testing and bug reporting.
 
 ---
 
-## Education & Certificates
+## Education
 
-**Software Testing Certification** — SEDC Academy, Skopje (2023 – 2024)
-**Bachelor of Laws (LL.B.)** — Ss. Cyril and Methodius University of Skopje (2019 – 2022)
+**Software Testing**  
+SEDC Academy, Skopje  
+2023 – 2024
+
+**Bachelor of Laws (LL.B.)**  
+Ss. Cyril and Methodius University of Skopje  
+2019 – 2022
+
+### Certificates
 
 - [SEDC Software Testing Certificate](https://drive.google.com/file/d/1qiihwgKm7jfKbos8qDT1Iw-Eq8ZBxFBZ/view)
 - [Udemy Software Testing Certificate](https://drive.google.com/file/d/1YCAoKwOnpPqEccIDndVx9PpUuPGXYvr1/view)
-- [Udemy — AI & ChatGPT for QA Engineers](https://drive.google.com/file/d/1zvTuVAjzTm2h7-DmfeSmzevOel_YQkzY/view)
+- [AI & ChatGPT for QA Engineers](https://drive.google.com/file/d/1zvTuVAjzTm2h7-DmfeSmzevOel_YQkzY/view)
 
 ---
 
-## More Projects
+## Additional QA Practice
 
-### 🎭 Earlier Playwright Project
-- [UI Automation (SauceDemo)](https://github.com/KristijanManovski/Portfolio/tree/main/playwright-saucedemo)
-- [Test Plan — SauceDemo](https://github.com/KristijanManovski/Portfolio/blob/main/playwright-saucedemo/TEST_PLAN.md)
+Alongside the four main projects, this repository includes smaller practical exercises and learning materials.
 
-### 📬 Postman
+### UI Automation — SauceDemo
+
+- [Playwright SauceDemo Project](https://github.com/KristijanManovski/Portfolio/tree/main/playwright-saucedemo)
+- [Test Plan](https://github.com/KristijanManovski/Portfolio/blob/main/playwright-saucedemo/TEST_PLAN.md)
+
+### API Testing — Postman
+
 - [FakeStore E-commerce Order Flow](https://github.com/KristijanManovski/Portfolio/blob/main/FakeStoreAPI%20E-commerce%20Order%20Flow.postman_collection.json)
 - [Reqres CRUD API Testing](https://github.com/KristijanManovski/Portfolio/blob/main/Reqres_CRUD_API_Testing.postman_collection.json)
 
-### 🗄️ SQL
+### SQL
+
 - [SQL Backend Validation Examples](https://github.com/KristijanManovski/Portfolio/blob/main/sql_backend_validation.sql)
 
-### 📝 Manual Testing
+### Manual Testing
 
-<details>
-<summary><b>Test Cases: The Internet</b> (https://the-internet.herokuapp.com) · click to open</summary>
+- Test cases for [The Internet](https://the-internet.herokuapp.com).
+- Test cases for [Automation Exercise](https://automationexercise.com).
+- Practical bug reports and defect documentation.
 
-<br>
+### AI QA Resources
 
-**Test data:** username `tomsmith`, password `SuperSecretPassword!` · **Environment:** Chrome (latest)
+- [AI QA Prompt Library](./PROMPT_LIBRARY.md)
 
-| ID | Title | Steps | Expected result | Priority |
-|---|---|---|---|---|
-| TC-INT-01 | Login with valid credentials | Open `/login`, enter valid username and password, click Login | Secure Area page opens; message "You logged into a secure area!" is shown | High |
-| TC-INT-02 | Login with invalid username | Open `/login`, enter a wrong username and any password, click Login | Message "Your username is invalid!" is shown; user stays on the login page | High |
-| TC-INT-03 | Login with wrong password | Open `/login`, enter `tomsmith` and a wrong password, click Login | Message "Your password is invalid!" is shown; user stays on the login page | High |
-| TC-INT-04 | Add and remove elements | Open `/add_remove_elements/`, click "Add Element", then click the new "Delete" button | A Delete button appears after adding, and disappears after clicking it | Medium |
-| TC-INT-05 | Select a dropdown option | Open `/dropdown`, select "Option 2" | "Option 2" is shown as the selected value | Low |
+---
 
-</details>
+## Languages
 
-<details>
-<summary><b>Test Cases: Automation Exercise</b> (https://automationexercise.com) · click to open</summary>
+- Macedonian — Native
+- English — Professional
 
-<br>
+---
 
-**Environment:** Chrome (latest). No account needed for these cases.
+## Contact
 
-| ID | Title | Steps | Expected result | Priority |
-|---|---|---|---|---|
-| TC-AE-01 | Login with incorrect credentials | Click "Signup / Login", enter an unregistered email and any password, click Login | Error "Your email or password is incorrect!" is shown | High |
-| TC-AE-02 | Search for a product | Open "Products", enter a product name (for example "top") in the search field, click Search | "Searched Products" section opens with items matching the search | High |
-| TC-AE-03 | Add a product to the cart | Open "Products", hover over the first product, click "Add to cart", then "View Cart" | The product is in the cart with its price, quantity 1, and correct total | High |
-| TC-AE-04 | Add two products to the cart | Add the first product, click "Continue Shopping", add the second product, open the cart | Both products are listed with correct prices and totals | Medium |
-| TC-AE-05 | Subscribe from the footer | Scroll to the footer, enter an email in "Subscription", click the arrow button | Message "You have been successfully subscribed!" is shown | Low |
+I am open to opportunities in Manual QA, Junior QA Engineering, API Testing, and QA roles that combine manual testing with automation fundamentals.
 
-</details>
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/kristijan-manovski-734191297)
+- **GitHub:** [View my repositories](https://github.com/KristijanManovski)
 
-<details>
-<summary><b>Bug Reports</b> (found on practice sites with intentional defects) · click to open</summary>
-
-<br>
-
-Environment for all bugs: Chrome (latest), https://the-internet.herokuapp.com
-
-**BUG-001: Login error messages reveal which field is wrong** · Severity: Medium (security)
-1. Open `/login`
-2. Enter a wrong username and any password, click Login
-3. Note the message, then enter `tomsmith` with a wrong password and click Login again
-
-*Actual:* two different messages appear ("Your username is invalid!" and "Your password is invalid!"), so an attacker can tell which usernames exist.
-*Expected:* one generic message for both cases, for example "Your username or password is invalid."
-
-**BUG-002: Images on the Broken Images page do not load** · Severity: Low
-1. Open `/broken_images`
-2. Look at the images on the page, then check the Network tab in DevTools
-
-*Actual:* some images show the broken-image icon and their requests fail.
-*Expected:* all images load.
-
-**BUG-003: JavaScript error on page load** · Severity: Low
-1. Open `/javascript_error`
-2. Open the Console tab in DevTools
-
-*Actual:* a JavaScript error is logged when the page loads.
-*Expected:* no errors in the console.
-
-</details>
+Thank you for visiting my QA portfolio.
