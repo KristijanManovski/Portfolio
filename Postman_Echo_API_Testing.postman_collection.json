@@ -1,0 +1,345 @@
+{
+  "info": {
+    "_postman_id": "542f8af8-543f-41d6-8ecd-83858452f31f",
+    "name": "Postman Echo API Testing",
+    "description": "A reusable API testing collection built against the official Postman Echo service. It demonstrates GET, POST, PUT, PATCH, DELETE, Basic Auth, query parameters, headers, and automated response assertions. Echo requests are reflected back; write requests do not create persistent records.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "33405773",
+    "_collection_link": "https://go.postman.co/collection/33405773-542f8af8-543f-41d6-8ecd-83858452f31f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET - Retrieve Query Parameters",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Response is JSON', function () { pm.response.to.be.json; });",
+              "const json = pm.response.json();",
+              "pm.test('Query parameter search is returned', function () { pm.expect(json.args.search).to.eql('qa-testing'); });",
+              "pm.test('Query parameter page is returned', function () { pm.expect(json.args.page).to.eql('2'); });",
+              "pm.test('Request URL is returned', function () { pm.expect(json.url).to.include('/get'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/get?search=qa-testing&page=2",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "get"
+          ],
+          "query": [
+            {
+              "key": "search",
+              "value": "qa-testing"
+            },
+            {
+              "key": "page",
+              "value": "2"
+            }
+          ]
+        },
+        "description": "Checks GET request handling and query parameter validation."
+      },
+      "response": []
+    },
+    {
+      "name": "POST - Create User Payload",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Response is JSON', function () { pm.response.to.be.json; });",
+              "const json = pm.response.json();",
+              "pm.test('POST payload is echoed correctly', function () { pm.expect(json.json.name).to.eql('Kristijan Manovski'); pm.expect(json.json.job).to.eql('QA Engineer'); });",
+              "pm.test('Email is returned', function () { pm.expect(json.json.email).to.eql('qa@example.com'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Kristijan Manovski\",\n  \"job\": \"QA Engineer\",\n  \"email\": \"qa@example.com\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/post",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "post"
+          ]
+        },
+        "description": "Sends a JSON payload and validates the echoed request body. Echo does not persist the user."
+      },
+      "response": []
+    },
+    {
+      "name": "PUT - Replace User Payload",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Response is JSON', function () { pm.response.to.be.json; });",
+              "const json = pm.response.json();",
+              "pm.test('PUT payload is echoed correctly', function () { pm.expect(json.json.id).to.eql(101); pm.expect(json.json.active).to.eql(true); });",
+              "pm.test('Updated job is returned', function () { pm.expect(json.json.job).to.eql('QA Engineer'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": 101,\n  \"name\": \"Kristijan Manovski\",\n  \"job\": \"QA Engineer\",\n  \"active\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/put",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "put"
+          ]
+        },
+        "description": "Demonstrates a PUT request with full resource-style payload validation."
+      },
+      "response": []
+    },
+    {
+      "name": "PATCH - Update User Field",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Response is JSON', function () { pm.response.to.be.json; });",
+              "const json = pm.response.json();",
+              "pm.test('PATCH field is echoed correctly', function () { pm.expect(json.json.job).to.eql('Senior QA Engineer'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"job\": \"Senior QA Engineer\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/patch",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "patch"
+          ]
+        },
+        "description": "Demonstrates a partial-update request and validates the changed field."
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE - Delete Resource Example",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Response is JSON', function () { pm.response.to.be.json; });",
+              "const json = pm.response.json();",
+              "pm.test('Deleted resource ID was sent', function () { pm.expect(json.args.id).to.eql('101'); });",
+              "pm.test('Request URL is the DELETE endpoint', function () { pm.expect(json.url).to.include('/delete'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/delete?id=101",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "delete"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "101"
+            }
+          ]
+        },
+        "description": "Demonstrates DELETE request handling and validates the resource identifier. No persistent resource is deleted."
+      },
+      "response": []
+    },
+    {
+      "name": "GET - Basic Authentication",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "",
+              "pm.test('Status code is 200', function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test('Authentication succeeds', function () {",
+              "    pm.expect(pm.response.json().authenticated).to.eql(true);",
+              "});",
+              "",
+              "pm.test('Response is valid JSON', function () {",
+              "    pm.response.to.be.json;",
+              "});",
+              "",
+              "pm.test('Authenticated property exists', function () {",
+              "    pm.expect(pm.response.json()).to.have.property('authenticated');",
+              "});",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "postman",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "password",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/basic-auth",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "basic-auth"
+          ]
+        },
+        "description": "Checks successful HTTP Basic Authentication using Postman Echo's documented test credentials."
+      },
+      "response": []
+    },
+    {
+      "name": "GET - Response Header Validation",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Custom response header is returned', function () { pm.expect(pm.response.headers.get('X-QA-Check')).to.eql('passed'); });",
+              "pm.test('Content-Type response header exists', function () { pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/response-headers?Content-Type=application%2Fjson&X-QA-Check=passed",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "response-headers"
+          ],
+          "query": [
+            {
+              "key": "Content-Type",
+              "value": "application%2Fjson"
+            },
+            {
+              "key": "X-QA-Check",
+              "value": "passed"
+            }
+          ]
+        },
+        "description": "Validates response headers and custom header behavior."
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://postman-echo.com",
+      "type": "string"
+    }
+  ]
+}
