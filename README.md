@@ -194,7 +194,7 @@ Smaller projects and examples from before the main projects above.
 
 ### Postman
 - [FakeStore E-commerce Order Flow](https://github.com/KristijanManovski/Portfolio/blob/main/FakeStoreAPI%20E-commerce%20Order%20Flow.postman_collection.json)
-- [Reqres CRUD API Testing](https://github.com/KristijanManovski/Portfolio/blob/main/Reqres_CRUD_API_Testing.postman_collection.json)
+- [Postman Echo API Testing](https://github.com/KristijanManovski/Portfolio/blob/main/Postman_Echo_API_Testing.postman_collection.json)
 
 ### SQL
 - [SQL Backend Validation Examples](https://github.com/KristijanManovski/Portfolio/blob/main/sql_backend_validation.sql)
